@@ -1,55 +1,63 @@
-# Prerequisites
-*.d
+# ---------- 通用 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.idea/
+.vscode/
+.vs/
 
-# Object files
+# ---------- C/C++ 编译产物 ----------
 *.o
-*.ko
 *.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
+*.d
 *.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
+*.lib
+*.elf
+*.out
+*.exe
 *.dll
 *.so
 *.so.*
 *.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
+*.gch
+*.pch
 *.pdb
+*.idb
+*.ilk
+*.exp
+*.dSYM/
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# ---------- Keil MDK (uVision) ----------
+# 注意：*.uvprojx / *.uvproj / *.ioc 要保留，不要加进来
+*.uvguix.*
+*.uvoptx
+*.dep
+*.crf
+*.lnp
+*.lst
+*.map
+*.sct
+*.axf
+*.hex
+*.bin
+*.htm
+*.build_log.htm
+*.iex
+*.scvd
+EventRecorderStub.scvd
+Objects/
+Object/
+Listings/
+Listing/
+DebugConfig/
+RTE/_*/
 
-# debug information files
-*.dwo
+# ---------- STM32CubeIDE ----------
+Debug/
+Release/
+.settings/
